@@ -1,0 +1,6 @@
+<Bindings>
+    <!-- Options > Keybindings > Heroique. No default key, so it never takes one you already use. -->
+    <Binding name="HEROIQUE_SHOWCASE" category="BINDING_HEADER_HEROIQUE">
+        Heroique_ToggleShowcase()
+    </Binding>
+</Bindings>

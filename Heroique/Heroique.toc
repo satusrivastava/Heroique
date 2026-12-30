@@ -1,0 +1,65 @@
+## Interface: 11509
+## Title: Heroique
+## Author: Bonkington-Firemaw
+## Notes: A character panel with full stats for your class, an honor planner and a camera view of your character, plus windows for friends, guild, raid, talents, quests and professions in the same style.
+## Version: 1.0.0
+## X-License: GPL v2
+## SavedVariables: HeroiqueDB
+## SavedVariablesPerCharacter: HeroiqueCharDB
+## IconTexture: Interface\AddOns\Heroique\Media\Heroique
+
+Locale\enUS.lua
+Locale\enUS_Panels.lua
+
+Core\Compat.lua
+Core\Core.lua
+Core\Theme.lua
+
+Data\Themes.lua
+Data\Constants.lua
+Data\Formulas.lua
+Data\Gear.lua
+Data\Collect.lua
+Data\BuffStats.lua
+Data\Known.lua
+Data\Buffs.lua
+Data\Stats.lua
+Data\Presets.lua
+Data\Ranks.lua
+Data\Honor.lua
+Data\Materials.lua
+Data\RaidBuffs.lua
+
+UI\Widgets.lua
+UI\Boxes.lua
+UI\Places.lua
+UI\Deck.lua
+UI\Bar.lua
+UI\Model.lua
+UI\Studio.lua
+UI\StatTip.lua
+UI\Window.lua
+UI\Swap.lua
+UI\Stage.lua
+UI\Editor.lua
+UI\Details.lua
+UI\Pet.lua
+UI\Lists.lua
+UI\Honor.lua
+UI\Inspect.lua
+UI\SideCamera.lua
+UI\Showcase.lua
+UI\Settings.lua
+UI\Setup.lua
+
+Panels\Shell.lua
+Panels\Kit.lua
+Panels\Professions.lua
+Panels\Quests.lua
+Panels\Talents.lua
+Panels\Social.lua
+Panels\Friends.lua
+Panels\Guild.lua
+Panels\RaidMembers.lua
+Panels\RaidSide.lua
+Panels\Raid.lua
