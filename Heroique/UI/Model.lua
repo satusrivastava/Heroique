@@ -17,7 +17,7 @@ function ui.Model(parent, load, zoomMost)
     local turning, zooming, returning = {}, {}, {}
 
     local function Apply()
-        model:SetPosition(0, 0, 0)
+        model:SetPosition(0, model.away or 0, 0) -- see Overlap.lua
         -- Without the second argument the game plays its own little turn to the new angle, on top of this one.
         model:SetRotation(view.facing, false)
         model:SetPortraitZoom(view.zoom)
@@ -108,5 +108,6 @@ function ui.Model(parent, load, zoomMost)
             Apply()
         end)
     end)
+    ui.WatchModel(model)
     return model
 end

@@ -35,6 +35,7 @@ UI\Boxes.lua
 UI\Places.lua
 UI\Deck.lua
 UI\Bar.lua
+UI\Overlap.lua
 UI\Model.lua
 UI\Studio.lua
 UI\StatTip.lua
